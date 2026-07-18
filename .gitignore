@@ -1,0 +1,54 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment variables (NEVER commit)
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vector store data (local Chroma)
+data/vectorstore/
+
+# Logs
+logs/
+*.log
+
+# Test / Coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Alembic
+src/core/db/migrations/versions/*.pyc
+
+# Docker
+docker-compose.override.yml
+
+# uv
+uv.lock
+
+# Notebooks checkpoints
+.ipynb_checkpoints/

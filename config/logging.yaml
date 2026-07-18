@@ -1,0 +1,83 @@
+# ============================================================
+# Structured Logging Configuration
+# ============================================================
+# Guardrail decisions and MCP tool calls log at INFO with
+# role + resource context, so a plain log tail already
+# tells a story about who accessed what.
+# ============================================================
+
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  standard:
+    format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+
+  json:
+    (): pythonjsonlogger.jsonlogger.JsonFormatter
+    format: "%(asctime)s %(name)s %(levelname)s %(message)s"
+    rename_fields:
+      asctime: timestamp
+      levelname: level
+      name: logger
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: DEBUG
+    formatter: standard
+    stream: ext://sys.stdout
+
+  file:
+    class: logging.handlers.RotatingFileHandler
+    level: INFO
+    formatter: json
+    filename: logs/enterprise_agent.log
+    maxBytes: 10485760    # 10 MB
+    backupCount: 5
+    encoding: utf-8
+
+loggers:
+  # --- Core application loggers ---
+  core:
+    level: DEBUG
+    handlers: [console, file]
+    propagate: false
+
+  core.mcp_server:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+
+  core.guardrails:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+
+  core.rag:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+
+  core.graph:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+
+  core.llm:
+    level: INFO
+    handlers: [console, file]
+    propagate: false
+
+  # --- Third-party noise reduction ---
+  httpx:
+    level: WARNING
+  httpcore:
+    level: WARNING
+  urllib3:
+    level: WARNING
+
+root:
+  level: INFO
+  handlers: [console]
