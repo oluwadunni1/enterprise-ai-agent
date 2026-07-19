@@ -1,0 +1,196 @@
+FACILITIES MANAGEMENT SERVICES AGREEMENT
+
+THIS AGREEMENT is made on 1 March 2024
+
+PARTIES:
+(1) Aegis Procurement Solutions Ltd. ("Client"), incorporated in England and Wales; and
+(2) Ironbridge Facilities Group Ltd. ("FM Provider"), incorporated in England and Wales.
+
+BACKGROUND
+
+A. Client requires the management and maintenance of its office premises at 22 King Street, London, EC2V 8BB and such other premises as the parties may agree in writing from time to time ("Premises").
+
+B. FM Provider has agreed to provide facilities management services in respect of the Premises on the terms set out in this Agreement.
+
+IT IS AGREED as follows:
+
+PART A — GENERAL TERMS
+
+1. DEFINITIONS AND INTERPRETATION
+
+In this Agreement, unless the context requires otherwise:
+
+"Annual Report" means the report to be prepared by FM Provider each April containing details of Services delivered, performance against KPIs, expenditure against budget, and recommendations for the forthcoming contract year.
+
+"Business Day" means a day other than Saturday, Sunday, or a public holiday in England and Wales.
+
+"Contract Year" means each successive twelve-month period commencing on the Effective Date (or its anniversary).
+
+"CAFM System" means the computer-aided facilities management system to be used by FM Provider to manage work orders, assets, and planned preventative maintenance.
+
+"Critical System" means any system or equipment identified as critical in Schedule 3, including HVAC, electrical supply, and data centre cooling.
+
+"Effective Date" means 1 March 2024.
+
+"Emergency" means a situation requiring immediate action to protect life, prevent injury, or prevent significant damage to property or systems.
+
+"FM Manager" means the FM Provider's representative with day-to-day responsibility for managing the Services.
+
+"Hard Services" means maintenance and management of the building fabric and building services, as described in Schedule 1 Part A.
+
+"Planned Preventative Maintenance" or "PPM" means the scheduled programme of inspection, testing, and maintenance activities set out in Schedule 2.
+
+"Reactive Maintenance" means unplanned maintenance and repair work arising from breakdowns, defects, or other unexpected events.
+
+"Soft Services" means cleaning, security, reception, post room, and related services as described in Schedule 1 Part B.
+
+2. SERVICES
+
+2.1 FM Provider shall provide the services described in Schedule 1 ("Services") at the Premises from the Effective Date.
+
+2.2 FM Provider shall provide the Services:
+    (a) with all reasonable skill, care, and diligence;
+    (b) using appropriately qualified, experienced, and vetted personnel;
+    (c) in compliance with all applicable legislation, including the Health and Safety at Work Act 1974, the Electricity at Work Regulations 1989, the Gas Safety (Installation and Use) Regulations 1998, and all applicable fire safety legislation;
+    (d) in accordance with the Key Performance Indicators ("KPIs") set out in Schedule 4;
+    (e) in accordance with all relevant British Standards, industry codes of practice, and manufacturer recommendations; and
+    (f) in a manner that minimises disruption to Client's business operations.
+
+2.3 FM Provider shall appoint an FM Manager who shall be available during normal business hours (08:00-18:00 Monday to Friday) and reachable by telephone outside of normal business hours for Emergencies.
+
+2.4 FM Provider shall maintain a CAFM System recording all planned and reactive maintenance activities, asset information, and compliance documentation. Client shall have read access to the CAFM System at all times.
+
+3. PLANNED PREVENTATIVE MAINTENANCE
+
+3.1 FM Provider shall carry out PPM in accordance with the programme set out in Schedule 2, which has been prepared to comply with statutory requirements and manufacturers' recommendations.
+
+3.2 FM Provider shall update and maintain the PPM programme throughout the Term. Proposed changes to the PPM programme must be approved by Client in writing.
+
+3.3 FM Provider shall provide Client with monthly PPM compliance reports showing completion rates against the programme.
+
+4. REACTIVE MAINTENANCE AND RESPONSE TIMES
+
+4.1 FM Provider shall respond to Reactive Maintenance requests in accordance with the following response time standards:
+
+    | Priority | Description | Response Time | Completion Target |
+    |----------|-------------|---------------|-------------------|
+    | Emergency | Immediate threat to life or property | Attend within 1 hour | Make safe within 4 hours |
+    | Urgent | Critical system failure affecting operations | Attend within 4 hours | Restore within 8 hours |
+    | Priority | Non-critical failure causing inconvenience | Attend next Business Day | Complete within 3 Business Days |
+    | Routine | Minor defect, no immediate operational impact | Within 5 Business Days | Within 15 Business Days |
+
+4.2 FM Provider shall operate a helpdesk for reporting Reactive Maintenance requirements, available 24 hours a day, 7 days a week.
+
+5. FEES AND PAYMENT
+
+5.1 Management Fee. In consideration of the Services, Client shall pay FM Provider a monthly management fee as set out in Schedule 5 ("Management Fee"). The Management Fee is payable in advance on the first Business Day of each calendar month.
+
+5.2 Works Budget. In addition to the Management Fee, Client shall provide FM Provider with an annual works budget for Reactive Maintenance and minor works as set out in Schedule 5. FM Provider shall manage expenditure against this budget and obtain Client's approval for individual items exceeding £50,000.
+
+5.3 Invoicing. FM Provider shall invoice Client monthly. Invoices shall include:
+    (a) the monthly Management Fee;
+    (b) a reconciliation of the works budget; and
+    (c) details of any additional approved expenditure.
+
+5.4 Payment Terms. Client shall pay undisputed invoices within 30 days of the invoice date.
+
+6. PERFORMANCE AND KPIs
+
+6.1 FM Provider's performance shall be measured against the KPIs set out in Schedule 4.
+
+6.2 The parties shall hold monthly performance review meetings to review performance against KPIs, review outstanding and planned works, and address any issues.
+
+6.3 FM Provider shall prepare a quarterly performance report and an Annual Report.
+
+6.4 If FM Provider fails to achieve the minimum performance threshold for any KPI in two consecutive months, Client may serve a Performance Improvement Notice requiring FM Provider to prepare and implement a corrective action plan within twenty (20) Business Days.
+
+6.5 Service Credits. Where FM Provider fails to meet the response times set out in Clause 4.1 on more than 5% of occasions in any calendar month, Client shall be entitled to a service credit of 2% of the Management Fee for that month for each 1% of occasions above 5%.
+
+7. SUPPLY CHAIN
+
+7.1 FM Provider may use sub-contractors to deliver elements of the Services, provided that:
+    (a) FM Provider notifies Client of all sub-contractors used;
+    (b) all sub-contractors are appropriately qualified, insured, and vetted;
+    (c) FM Provider remains fully responsible for the acts and omissions of its sub-contractors; and
+    (d) sub-contractors comply with FM Provider's obligations under this Agreement.
+
+7.2 FM Provider shall not change any sub-contractor identified as "key" in Schedule 6 without Client's prior written consent.
+
+8. HEALTH, SAFETY, AND ENVIRONMENT
+
+8.1 FM Provider shall be responsible for health and safety management at the Premises in connection with the Services, including:
+    (a) preparation and maintenance of risk assessments and method statements for all activities;
+    (b) provision of appropriately trained and qualified operatives;
+    (c) management of contractor inductions and permits to work;
+    (d) maintenance of statutory compliance records; and
+    (e) reporting of accidents and near misses to Client.
+
+8.2 FM Provider shall have a documented Environmental Management System and shall implement reasonable measures to reduce the environmental impact of the Services, including waste minimisation and energy efficiency initiatives.
+
+9. TERM AND TERMINATION
+
+9.1 This Agreement shall commence on the Effective Date and continue for an initial period of three (3) years ("Initial Term").
+
+9.2 Following the Initial Term, this Agreement shall continue on a rolling annual basis unless either party gives not less than 90 days' written notice of termination prior to the expiry of the then-current year.
+
+9.3 Either party may terminate this Agreement immediately on written notice if the other party is in material breach and fails to remedy such breach within thirty (30) days of written notice.
+
+9.4 Client may terminate this Agreement for convenience on not less than ninety (90) days' written notice.
+
+10. GOVERNING LAW
+
+This Agreement is governed by the law of England and Wales.
+
+SCHEDULE 1 — SERVICES DESCRIPTION
+
+PART A — HARD SERVICES
+1. Mechanical, Electrical & Plumbing (MEP) maintenance
+2. HVAC servicing and maintenance
+3. Lifts and escalators maintenance
+4. Fire protection systems (alarms, sprinklers, suppression)
+5. Building Management System (BMS) operation and monitoring
+6. Lightning protection systems
+7. Roof and building fabric maintenance
+8. Plumbing and drainage maintenance
+
+PART B — SOFT SERVICES
+1. Office cleaning (daily)
+2. Window cleaning (quarterly external; monthly internal)
+3. Waste management and recycling
+4. Reception and visitor management
+5. Post room services
+6. Security (CCTV monitoring, access control management)
+7. Pest control
+8. Grounds maintenance (monthly)
+9. Catering facilities management
+
+SCHEDULE 4 — KEY PERFORMANCE INDICATORS
+
+| KPI | Target | Minimum Acceptable |
+|-----|--------|--------------------|
+| PPM Completion Rate | 98% | 95% |
+| Emergency Response | 100% within 1 hour | 95% |
+| Urgent Response | 98% within 4 hours | 95% |
+| Helpdesk Calls Answered | 95% within 30 seconds | 90% |
+| Work Order Completion (Routine) | 90% on time | 85% |
+| Client Satisfaction Score | 4.0/5.0 | 3.5/5.0 |
+| Statutory Compliance | 100% | 100% |
+
+SCHEDULE 5 — FEES
+
+Management Fee: £14,250 per month (excl. VAT)
+Annual Works Budget: £85,000 per year
+Emergency Call-Out Rate (outside hours): £175 per hour
+Specialist Contractor Coordination Fee: 10% of specialist contractor invoices
+
+IN WITNESS WHEREOF:
+
+Aegis Procurement Solutions Ltd.:
+Name: _________________________
+Title: Head of Operations
+Date: 1 March 2024
+
+Ironbridge Facilities Group Ltd.:
+Name: _________________________
+Title: Operations Director
+Date: 1 March 2024
