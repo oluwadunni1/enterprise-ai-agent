@@ -1,0 +1,179 @@
+PROFESSIONAL SERVICES MASTER AGREEMENT
+
+This Professional Services Master Agreement ("Agreement") is made and entered into as of 1 June 2024 ("Effective Date") between:
+
+Aegis Procurement Solutions Ltd., with registered office at 22 King Street, London, EC2V 8BB ("Client"); and
+
+Atlas Consulting Group Ltd., with registered office at 1 Moorgate, London, EC2R 6JH ("Consultant").
+
+1. SCOPE OF AGREEMENT
+
+1.1 This Agreement establishes the general terms and conditions under which Consultant will provide professional consulting services to Client. Specific engagements shall be governed by individual Statements of Work entered into pursuant to this Agreement.
+
+1.2 This Agreement does not commit Client to purchase any minimum volume of services. Client shall only be obligated to pay for services actually performed pursuant to executed Statements of Work.
+
+2. PROFESSIONAL SERVICES
+
+2.1 Consultant shall perform the professional services specified in each Statement of Work ("Services"), including:
+    (a) Strategic procurement advisory
+    (b) Supplier market analysis and benchmarking
+    (c) Contract negotiation support
+    (d) Procurement process improvement
+    (e) Spend analysis and category management
+    (f) Vendor due diligence
+
+2.2 Consultant shall assign appropriately qualified and experienced personnel to perform the Services. Client may reasonably request replacement of any Consultant personnel assigned to Client engagements.
+
+2.3 Key Personnel identified in a Statement of Work may not be replaced without Client's prior written consent, not to be unreasonably withheld.
+
+3. STATEMENTS OF WORK
+
+3.1 Each Statement of Work shall, at minimum, include:
+    (a) Description of the Services to be performed
+    (b) Deliverables and acceptance criteria
+    (c) Timeline and milestones
+    (d) Fees and payment schedule
+    (e) Names of key personnel
+    (f) Any applicable special terms
+
+3.2 Statements of Work shall be effective upon execution by authorised representatives of both parties.
+
+3.3 Changes to Statements of Work require a Change Order executed by both parties.
+
+4. FEES AND PAYMENT
+
+4.1 Daily Rates. Consultant shall charge Client for Services at the daily rates specified in each Statement of Work. Current standard daily rates are:
+
+    | Grade | Daily Rate (excl. VAT) |
+    |-------|----------------------|
+    | Partner | £2,400 |
+    | Director | £1,800 |
+    | Manager | £1,200 |
+    | Senior Consultant | £850 |
+    | Consultant | £650 |
+
+4.2 Expenses. Reasonable expenses incurred in connection with the Services shall be reimbursed at cost, provided they:
+    (a) are pre-approved by Client for amounts exceeding £500;
+    (b) are supported by valid receipts; and
+    (c) comply with Client's expense reimbursement policy.
+
+4.3 Invoicing and Payment. Consultant shall invoice Client monthly for Services performed in the preceding month. Payment is due within 30 days of invoice date.
+
+5. DELIVERABLES AND ACCEPTANCE
+
+5.1 For each deliverable specified in a Statement of Work, Client shall have fifteen (15) business days following delivery to review and either:
+    (a) accept the deliverable in writing; or
+    (b) provide Consultant with written notice specifying any deficiencies.
+
+5.2 If Client provides notice of deficiencies, Consultant shall remedy them within the time agreed in the relevant SOW and resubmit the deliverable. The acceptance process shall then recommence.
+
+5.3 A deliverable shall be deemed accepted if Client does not provide written notice of deficiencies within the review period.
+
+6. CONFIDENTIALITY AND NON-DISCLOSURE
+
+6.1 "Confidential Information" means any non-public information of either party that is identified as confidential or that a reasonable person would understand to be confidential in the context of the relationship.
+
+6.2 Each party shall maintain the confidentiality of the other party's Confidential Information and shall not disclose it to any third party without prior written consent, except:
+    (a) to its employees and contractors who need to know such information and are bound by confidentiality obligations at least as protective as those herein; or
+    (b) as required by applicable law or regulation.
+
+6.3 Consultant shall not use Client's Confidential Information for any purpose other than performing the Services.
+
+6.4 These confidentiality obligations shall survive termination for five (5) years.
+
+7. NON-SOLICITATION
+
+7.1 During the Term and for twelve (12) months thereafter, neither party shall, without the other party's prior written consent, directly or indirectly solicit for employment any personnel of the other party who was involved in the performance or receipt of Services.
+
+7.2 A general advertisement for employment not specifically targeting the other party's personnel shall not constitute a breach of this Clause.
+
+8. INTELLECTUAL PROPERTY AND WORK PRODUCT
+
+8.1 All work product, reports, analyses, and other materials specifically created by Consultant for Client under a Statement of Work ("Work Product") shall, upon full payment of all applicable fees, be owned by Client.
+
+8.2 Consultant hereby assigns to Client all Intellectual Property Rights in the Work Product, effective upon full payment.
+
+8.3 Notwithstanding the foregoing, Consultant shall retain ownership of its pre-existing methodologies, frameworks, tools, and know-how ("Consultant Background IP"), and is granted a licence to use Client Work Product solely to the extent embedded in such Consultant Background IP.
+
+9. DATA PROTECTION
+
+9.1 Each party shall comply with the UK GDPR and all applicable data protection legislation.
+
+9.2 Where Consultant processes personal data on Client's behalf, the Data Processing Addendum appended as Schedule A shall apply.
+
+10. COMPLIANCE
+
+10.1 Consultant shall comply with all applicable laws and regulations in performing the Services, including:
+    (a) the Bribery Act 2010;
+    (b) the Modern Slavery Act 2015;
+    (c) UK data protection legislation; and
+    (d) health and safety legislation.
+
+10.2 Consultant shall maintain adequate procedures to prevent bribery and corruption and shall procure that its subcontractors do likewise.
+
+11. INSURANCE
+
+11.1 Consultant shall maintain throughout the Term:
+    (a) Professional Indemnity insurance of not less than £2,000,000 per claim;
+    (b) Public Liability insurance of not less than £5,000,000; and
+    (c) Employer's Liability insurance as required by law.
+
+11.2 Consultant shall provide evidence of such insurance upon Client's written request.
+
+12. LIMITATION OF LIABILITY
+
+12.1 Subject to Clause 12.2, each party's total liability shall not exceed £500,000 or the total Fees paid in the twelve months preceding the relevant claim, whichever is greater.
+
+12.2 Neither party shall be liable for indirect or consequential losses.
+
+12.3 Nothing in this Clause limits liability for fraud, wilful misconduct, death or personal injury, or any other liability that cannot be limited by law.
+
+13. TERM AND TERMINATION
+
+13.1 This Agreement shall commence on the Effective Date and continue until terminated.
+
+13.2 Either party may terminate this Agreement for convenience by giving sixty (60) days' written notice.
+
+13.3 Either party may terminate this Agreement immediately upon written notice for the other party's material breach not remedied within thirty (30) days of written notice.
+
+14. GOVERNING LAW
+
+This Agreement is governed by the laws of England and Wales. The parties submit to the exclusive jurisdiction of the English courts.
+
+IN WITNESS WHEREOF, the parties have caused this Agreement to be executed by their duly authorised representatives.
+
+Aegis Procurement Solutions Ltd.:
+Signature: _________________________
+Name: ___________________________
+Title: Director of Procurement
+Date: 1 June 2024
+
+Atlas Consulting Group Ltd.:
+Signature: _________________________
+Name: ___________________________
+Title: Managing Partner
+Date: 1 June 2024
+
+SCHEDULE A — DATA PROCESSING ADDENDUM
+
+This Data Processing Addendum ("DPA") forms part of the Professional Services Master Agreement.
+
+1. Scope. This DPA applies where Consultant processes personal data on behalf of Client in connection with the Services.
+
+2. Definitions. Terms used in this DPA have the meanings given in the UK GDPR.
+
+3. Processing Instructions. Consultant shall process personal data only on Client's documented instructions and shall promptly notify Client if it considers any instruction to be unlawful.
+
+4. Sub-processing. Consultant shall not engage sub-processors without Client's prior written consent. A list of approved sub-processors is attached as Exhibit A.
+
+5. Security. Consultant shall implement appropriate technical and organisational measures to protect personal data against unauthorised or unlawful processing and accidental loss, including:
+    (a) encryption of personal data in transit and at rest;
+    (b) access controls and user authentication;
+    (c) regular security assessments; and
+    (d) staff confidentiality and data protection training.
+
+6. Data Breach Notification. Consultant shall notify Client without undue delay (and no later than 48 hours) after becoming aware of a personal data breach, providing all available information about the breach.
+
+7. Data Subject Rights. Consultant shall assist Client in fulfilling data subject rights requests received in connection with Client's data.
+
+8. Return and Deletion. Upon termination of the Agreement, Consultant shall, at Client's choice, return or securely delete all personal data.
